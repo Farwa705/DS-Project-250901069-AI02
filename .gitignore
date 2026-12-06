@@ -66,3 +66,20 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# Visual Studio
+.vs/
+*.sln.docstates
+Debug/
+Release/
+x64/
+*.exe
+
+# Python
+__pycache__/
+*.pyc
+
+# Big datasets (keep generator scripts, not the data)
+*.csv
+!benchmarks/results.csv
+!data_scripts/sample_*.csv
