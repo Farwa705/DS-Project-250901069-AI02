@@ -83,3 +83,4 @@ __pycache__/
 *.csv
 !benchmarks/results.csv
 !data_scripts/sample_*.csv
+*.user
