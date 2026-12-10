@@ -28,8 +28,8 @@ public:
         if (search(b.isbn) != nullptr) return false;
 
         Node* n = new Node(b);
-        n->next = head;      // naya node purane head ke aage
-        head = n;            // ab head naya node hai
+        n->next = head;      
+        head = n;           
         count++;
         return true;
     }

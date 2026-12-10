@@ -125,6 +125,7 @@
   <ItemGroup>
     <ClInclude Include="Book.h" />
     <ClInclude Include="Catalog.h" />
+    <ClInclude Include="HashTable.h" />
     <ClInclude Include="LinkedList.h" />
   </ItemGroup>
   <ItemGroup>
