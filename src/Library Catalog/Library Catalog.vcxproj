@@ -123,6 +123,8 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClInclude Include="AVLTree.h" />
+    <ClInclude Include="Benchmark.h" />
     <ClInclude Include="Book.h" />
     <ClInclude Include="Catalog.h" />
     <ClInclude Include="HashTable.h" />
